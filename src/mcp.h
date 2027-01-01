@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Traliran
+
 /*
  * mcp.h - Model Context Protocol client (Streamable HTTP + JSON-RPC 2.0).
  * Mirrors web implementation from mcp.js and app.js agent loop.

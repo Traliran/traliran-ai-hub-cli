@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Traliran
+
 /*
  * sessions.h - reusable multi-chat session store shared by the IDE agent and RAG.
  * Each session owns a chat log; the whole list is persisted as a JSON array

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Traliran
+
 /*
  * ide.c - AI IDE: VFS on disk, multi-repository workspaces, real-git version
  * control, custom bots, agent tools, and multi-chat agent sessions.

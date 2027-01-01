@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Traliran
+
 /*
  * app.h - Traliran AI Hub CLI: top-level screen management and main loop.
  */

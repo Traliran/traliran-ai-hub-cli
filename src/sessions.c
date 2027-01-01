@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Traliran
+
 /*
  * sessions.c - reusable multi-chat session store (IDE agent & RAG).
  * Persistence format matches the web app so chats survive reloads.

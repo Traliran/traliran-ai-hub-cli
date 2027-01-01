@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Traliran
+
 /*
  * rag.h - knowledge base (RAG) management, mirrors web gem_rag_kb store,
  * plus multi-chat RAG agent sessions (gem_rag_sessions).

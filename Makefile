@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Traliran
+
 # traliran-hub — Makefile
 # Совместимость: GNU make (любой Linux), clang/gcc, pkg-config/pkgconf, musl/glibc
 # Вес: -Os + --gc-sections + -s + LTO (опционально), без -g по умолчанию

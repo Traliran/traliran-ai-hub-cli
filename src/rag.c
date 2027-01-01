@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Traliran
+
 /*
  * rag.c - knowledge base (RAG) management + RAG agent (tools over uploaded docs).
  */

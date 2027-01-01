@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Traliran
+
 /*
  * config.h - app settings (provider, keys, parameters). Mirrors web app's
  * loadApiSettings()/saveApiSettings() on the gem_* storage keys.
